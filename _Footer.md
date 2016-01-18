@@ -1,4 +1,4 @@
-Copyright (c) 2012 Benjamin Eltzner
+Copyright (c) 2012 Benjamin Eltzner<br>
 Copyright (c) 2012 Adam Reichold
 
 This file is part of qpdfview.
